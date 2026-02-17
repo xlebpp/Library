@@ -1,0 +1,463 @@
+2025-12-12 14:27:50.592 +03:00 [INF] Now listening on: https://localhost:7080
+2025-12-12 14:27:50.655 +03:00 [INF] Now listening on: http://localhost:5213
+2025-12-12 14:27:50.780 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-12 14:27:50.780 +03:00 [INF] Hosting environment: Development
+2025-12-12 14:27:50.780 +03:00 [INF] Content root path: C:\Users\Dasha\Desktop\Syka\Piazda\LibrarySol\LibrarySol
+2025-12-12 14:27:50.974 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/index.html - null null
+2025-12-12 14:27:51.228 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-12 14:27:51.247 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/index.html - 200 null text/html;charset=utf-8 299.0829ms
+2025-12-12 14:27:51.251 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_vs/browserLink - null null
+2025-12-12 14:27:51.252 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 23.643ms
+2025-12-12 14:27:51.295 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_vs/browserLink - 200 null text/javascript; charset=UTF-8 44.9328ms
+2025-12-12 14:27:51.334 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - null null
+2025-12-12 14:27:51.346 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "GET api/Authors" for actions - LibrarySol.Conrollers.AuthorsController.GetAuthorById (LibrarySol),LibrarySol.Conrollers.AuthorsController.GetListOfAuthors (LibrarySol),LibrarySol.Conrollers.AuthorsController.GetAuthorsWithNumberOfBooks (LibrarySol). Actions require a unique method/path combination for Swagger/OpenAPI 3.0. Use ConflictingActionsResolver as a workaround
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-12 14:27:51.351 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 17.0868ms
+2025-12-12 14:31:28.570 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - null null
+2025-12-12 14:31:28.595 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "GET api/Authors" for actions - LibrarySol.Conrollers.AuthorsController.GetAuthorById (LibrarySol),LibrarySol.Conrollers.AuthorsController.GetListOfAuthors (LibrarySol),LibrarySol.Conrollers.AuthorsController.GetAuthorsWithNumberOfBooks (LibrarySol). Actions require a unique method/path combination for Swagger/OpenAPI 3.0. Use ConflictingActionsResolver as a workaround
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-12 14:31:28.636 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - 500 null text/html; charset=utf-8 69.1531ms
+2025-12-12 14:31:28.664 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_vs/browserLink - null null
+2025-12-12 14:31:28.665 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-12 14:31:28.668 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 2.4418ms
+2025-12-12 14:31:28.684 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_vs/browserLink - 200 null text/javascript; charset=UTF-8 19.1626ms
+2025-12-12 14:31:28.730 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/favicon.ico - null null
+2025-12-12 14:31:28.731 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/favicon.ico - 404 0 null 1.6287ms
+2025-12-12 14:31:28.733 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7080/favicon.ico, Response status code: 404
+2025-12-12 14:33:17.166 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/index.html - null null
+2025-12-12 14:33:17.195 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/index.html - 200 null text/html;charset=utf-8 30.459ms
+2025-12-12 14:33:17.224 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-12 14:33:17.225 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 2.085ms
+2025-12-12 14:33:17.226 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_vs/browserLink - null null
+2025-12-12 14:33:17.245 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_vs/browserLink - 200 null text/javascript; charset=UTF-8 19.6703ms
+2025-12-12 14:33:17.313 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - null null
+2025-12-12 14:33:17.316 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "GET api/Authors" for actions - LibrarySol.Conrollers.AuthorsController.GetAuthorById (LibrarySol),LibrarySol.Conrollers.AuthorsController.GetListOfAuthors (LibrarySol),LibrarySol.Conrollers.AuthorsController.GetAuthorsWithNumberOfBooks (LibrarySol). Actions require a unique method/path combination for Swagger/OpenAPI 3.0. Use ConflictingActionsResolver as a workaround
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-12 14:33:17.317 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 5.2634ms
+2025-12-12 14:33:18.856 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/index.html - null null
+2025-12-12 14:33:18.863 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/index.html - 200 null text/html;charset=utf-8 7.1761ms
+2025-12-12 14:33:18.887 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_vs/browserLink - null null
+2025-12-12 14:33:18.887 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-12 14:33:18.888 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 1.6713ms
+2025-12-12 14:33:18.903 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_vs/browserLink - 200 null text/javascript; charset=UTF-8 16.3284ms
+2025-12-12 14:33:18.925 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - null null
+2025-12-12 14:33:18.929 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "GET api/Authors" for actions - LibrarySol.Conrollers.AuthorsController.GetAuthorById (LibrarySol),LibrarySol.Conrollers.AuthorsController.GetListOfAuthors (LibrarySol),LibrarySol.Conrollers.AuthorsController.GetAuthorsWithNumberOfBooks (LibrarySol). Actions require a unique method/path combination for Swagger/OpenAPI 3.0. Use ConflictingActionsResolver as a workaround
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-12 14:33:18.930 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 4.7872ms
+2025-12-12 14:33:25.386 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - null null
+2025-12-12 14:33:25.392 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "GET api/Authors" for actions - LibrarySol.Conrollers.AuthorsController.GetAuthorById (LibrarySol),LibrarySol.Conrollers.AuthorsController.GetListOfAuthors (LibrarySol),LibrarySol.Conrollers.AuthorsController.GetAuthorsWithNumberOfBooks (LibrarySol). Actions require a unique method/path combination for Swagger/OpenAPI 3.0. Use ConflictingActionsResolver as a workaround
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-12 14:33:25.395 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - 500 null text/html; charset=utf-8 9.674ms
+2025-12-12 14:33:25.426 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_vs/browserLink - null null
+2025-12-12 14:33:25.427 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-12 14:33:25.429 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 1.8493ms
+2025-12-12 14:33:25.446 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_vs/browserLink - 200 null text/javascript; charset=UTF-8 20.5149ms
+2025-12-12 14:33:26.382 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - null null
+2025-12-12 14:33:26.390 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "GET api/Authors" for actions - LibrarySol.Conrollers.AuthorsController.GetAuthorById (LibrarySol),LibrarySol.Conrollers.AuthorsController.GetListOfAuthors (LibrarySol),LibrarySol.Conrollers.AuthorsController.GetAuthorsWithNumberOfBooks (LibrarySol). Actions require a unique method/path combination for Swagger/OpenAPI 3.0. Use ConflictingActionsResolver as a workaround
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-12 14:33:26.395 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - 500 null text/html; charset=utf-8 13.9425ms
+2025-12-12 14:33:26.428 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_vs/browserLink - null null
+2025-12-12 14:33:26.428 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-12 14:33:26.429 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 1.0106ms
+2025-12-12 14:33:26.441 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_vs/browserLink - 200 null text/javascript; charset=UTF-8 13.8682ms
+2025-12-12 14:33:26.922 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - null null
+2025-12-12 14:33:26.927 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "GET api/Authors" for actions - LibrarySol.Conrollers.AuthorsController.GetAuthorById (LibrarySol),LibrarySol.Conrollers.AuthorsController.GetListOfAuthors (LibrarySol),LibrarySol.Conrollers.AuthorsController.GetAuthorsWithNumberOfBooks (LibrarySol). Actions require a unique method/path combination for Swagger/OpenAPI 3.0. Use ConflictingActionsResolver as a workaround
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-12 14:33:26.929 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - 500 null text/html; charset=utf-8 7.2854ms
+2025-12-12 14:33:26.959 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_vs/browserLink - null null
+2025-12-12 14:33:26.960 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-12 14:33:26.961 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 0.9728ms
+2025-12-12 14:33:26.972 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_vs/browserLink - 200 null text/javascript; charset=UTF-8 13.8527ms
+2025-12-12 14:33:34.274 +03:00 [INF] Now listening on: https://localhost:7080
+2025-12-12 14:33:34.311 +03:00 [INF] Now listening on: http://localhost:5213
+2025-12-12 14:33:34.433 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-12 14:33:34.433 +03:00 [INF] Hosting environment: Development
+2025-12-12 14:33:34.434 +03:00 [INF] Content root path: C:\Users\Dasha\Desktop\Syka\Piazda\LibrarySol\LibrarySol
+2025-12-12 14:33:34.752 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/index.html - null null
+2025-12-12 14:33:34.964 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/index.html - 200 null text/html;charset=utf-8 220.0725ms
+2025-12-12 14:33:34.969 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-12 14:33:34.974 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 4.5365ms
+2025-12-12 14:33:34.989 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_vs/browserLink - null null
+2025-12-12 14:33:35.029 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_vs/browserLink - 200 null text/javascript; charset=UTF-8 40.9636ms
+2025-12-12 14:33:35.061 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - null null
+2025-12-12 14:33:35.073 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "POST api/Books" for actions - LibrarySol.Conrollers.BooksController.AddBook (LibrarySol),LibrarySol.Conrollers.BooksController.AddGenresToTheBook (LibrarySol). Actions require a unique method/path combination for Swagger/OpenAPI 3.0. Use ConflictingActionsResolver as a workaround
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-12 14:33:35.077 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 16.5347ms
+2025-12-12 14:34:05.453 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - null null
+2025-12-12 14:34:05.478 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "POST api/Books" for actions - LibrarySol.Conrollers.BooksController.AddBook (LibrarySol),LibrarySol.Conrollers.BooksController.AddGenresToTheBook (LibrarySol). Actions require a unique method/path combination for Swagger/OpenAPI 3.0. Use ConflictingActionsResolver as a workaround
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-12 14:34:05.533 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - 500 null text/html; charset=utf-8 80.9571ms
+2025-12-12 14:34:05.584 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_vs/browserLink - null null
+2025-12-12 14:34:05.584 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-12 14:34:05.586 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 2.9385ms
+2025-12-12 14:34:05.618 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.5081ms
+2025-12-12 14:37:31.266 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - null null
+2025-12-12 14:37:31.289 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "POST api/Books" for actions - LibrarySol.Conrollers.BooksController.AddBook (LibrarySol),LibrarySol.Conrollers.BooksController.AddGenresToTheBook (LibrarySol). Actions require a unique method/path combination for Swagger/OpenAPI 3.0. Use ConflictingActionsResolver as a workaround
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-12 14:37:31.298 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - 500 null text/html; charset=utf-8 29.7555ms
+2025-12-12 14:37:31.336 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_vs/browserLink - null null
+2025-12-12 14:37:31.336 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-12 14:37:31.337 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 2.1035ms
+2025-12-12 14:37:31.351 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_vs/browserLink - 200 null text/javascript; charset=UTF-8 15.5077ms
+2025-12-12 14:37:32.429 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - null null
+2025-12-12 14:37:32.438 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "POST api/Books" for actions - LibrarySol.Conrollers.BooksController.AddBook (LibrarySol),LibrarySol.Conrollers.BooksController.AddGenresToTheBook (LibrarySol). Actions require a unique method/path combination for Swagger/OpenAPI 3.0. Use ConflictingActionsResolver as a workaround
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-12 14:37:32.442 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - 500 null text/html; charset=utf-8 13.2971ms
+2025-12-12 14:37:32.485 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_vs/browserLink - null null
+2025-12-12 14:37:32.498 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-12 14:37:32.515 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 16.6945ms
+2025-12-12 14:37:32.521 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_vs/browserLink - 200 null text/javascript; charset=UTF-8 36.6865ms
+2025-12-12 14:37:34.967 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/index.html - null null
+2025-12-12 14:37:34.985 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/index.html - 200 null text/html;charset=utf-8 18.3684ms
+2025-12-12 14:37:35.028 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-12 14:37:35.034 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 7.142ms
+2025-12-12 14:37:35.044 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_vs/browserLink - null null
+2025-12-12 14:37:35.061 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_vs/browserLink - 200 null text/javascript; charset=UTF-8 17.0573ms
+2025-12-12 14:37:35.179 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - null null
+2025-12-12 14:37:35.187 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "POST api/Books" for actions - LibrarySol.Conrollers.BooksController.AddBook (LibrarySol),LibrarySol.Conrollers.BooksController.AddGenresToTheBook (LibrarySol). Actions require a unique method/path combination for Swagger/OpenAPI 3.0. Use ConflictingActionsResolver as a workaround
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-12 14:37:35.188 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 9.0552ms
+2025-12-12 14:37:36.382 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/index.html - null null
+2025-12-12 14:37:36.389 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/index.html - 200 null text/html;charset=utf-8 7.9641ms
+2025-12-12 14:37:36.432 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_vs/browserLink - null null
+2025-12-12 14:37:36.433 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-12 14:37:36.435 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 2.7398ms
+2025-12-12 14:37:36.456 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_vs/browserLink - 200 null text/javascript; charset=UTF-8 24.3576ms
+2025-12-12 14:37:36.504 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - null null
+2025-12-12 14:37:36.509 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "POST api/Books" for actions - LibrarySol.Conrollers.BooksController.AddBook (LibrarySol),LibrarySol.Conrollers.BooksController.AddGenresToTheBook (LibrarySol). Actions require a unique method/path combination for Swagger/OpenAPI 3.0. Use ConflictingActionsResolver as a workaround
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-12 14:37:36.513 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 9.6635ms
+2025-12-12 14:37:42.660 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - null null
+2025-12-12 14:37:42.668 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Conflicting method/path combination "POST api/Books" for actions - LibrarySol.Conrollers.BooksController.AddBook (LibrarySol),LibrarySol.Conrollers.BooksController.AddGenresToTheBook (LibrarySol). Actions require a unique method/path combination for Swagger/OpenAPI 3.0. Use ConflictingActionsResolver as a workaround
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-12 14:37:42.675 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - 500 null text/html; charset=utf-8 14.1735ms
+2025-12-12 14:37:42.730 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_vs/browserLink - null null
+2025-12-12 14:37:42.731 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-12 14:37:42.732 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 2.0464ms
+2025-12-12 14:37:42.747 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_vs/browserLink - 200 null text/javascript; charset=UTF-8 17.044ms
+2025-12-12 14:37:50.539 +03:00 [INF] Now listening on: https://localhost:7080
+2025-12-12 14:37:50.575 +03:00 [INF] Now listening on: http://localhost:5213
+2025-12-12 14:37:50.821 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-12 14:37:50.821 +03:00 [INF] Hosting environment: Development
+2025-12-12 14:37:50.822 +03:00 [INF] Content root path: C:\Users\Dasha\Desktop\Syka\Piazda\LibrarySol\LibrarySol
+2025-12-12 14:37:51.179 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/index.html - null null
+2025-12-12 14:37:51.394 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/index.html - 200 null text/html;charset=utf-8 223.1162ms
+2025-12-12 14:37:51.407 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-12 14:37:51.420 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 13.074ms
+2025-12-12 14:37:51.423 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_vs/browserLink - null null
+2025-12-12 14:37:51.462 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_vs/browserLink - 200 null text/javascript; charset=UTF-8 39.3801ms
+2025-12-12 14:37:51.497 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - null null
+2025-12-12 14:37:51.518 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 20.5584ms
+2025-12-12 14:38:43.173 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/api/Genres/all-genres - null null
+2025-12-12 14:38:43.234 +03:00 [INF] Executing endpoint 'LibrarySol.Conrollers.GenresController.GetAllGenres (LibrarySol)'
+2025-12-12 14:38:43.284 +03:00 [INF] Route matched with {action = "GetAllGenres", controller = "Genres"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllGenres(System.Threading.CancellationToken) on controller LibrarySol.Conrollers.GenresController (LibrarySol).
+2025-12-12 14:38:45.634 +03:00 [INF] Запрос всех жанров
+2025-12-12 14:38:45.636 +03:00 [INF] Получение всех жанров
+2025-12-12 14:38:46.457 +03:00 [INF] Executed DbCommand (28ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT g."Id", g."Name"
+FROM "Genres" AS g
+WHERE NOT (g."IsDeleted")
+2025-12-12 14:38:46.516 +03:00 [INF] Найдено 6 жанров
+2025-12-12 14:38:46.525 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Services.Dtos.GenresDto.ShowGenreDto, Services, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-12 14:38:46.539 +03:00 [INF] Executed action LibrarySol.Conrollers.GenresController.GetAllGenres (LibrarySol) in 3249.3184ms
+2025-12-12 14:38:46.540 +03:00 [INF] Executed endpoint 'LibrarySol.Conrollers.GenresController.GetAllGenres (LibrarySol)'
+2025-12-12 14:38:46.549 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/api/Genres/all-genres - 200 null application/json; charset=utf-8 3381.823ms
+2025-12-12 14:39:06.276 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/api/Genres/all-genres - null null
+2025-12-12 14:39:06.304 +03:00 [INF] Executing endpoint 'LibrarySol.Conrollers.GenresController.GetAllGenres (LibrarySol)'
+2025-12-12 14:39:06.306 +03:00 [INF] Route matched with {action = "GetAllGenres", controller = "Genres"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllGenres(System.Threading.CancellationToken) on controller LibrarySol.Conrollers.GenresController (LibrarySol).
+2025-12-12 14:39:06.388 +03:00 [INF] Запрос всех жанров
+2025-12-12 14:39:06.388 +03:00 [INF] Получение всех жанров
+2025-12-12 14:39:06.443 +03:00 [INF] Executed DbCommand (50ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT g."Id", g."Name"
+FROM "Genres" AS g
+WHERE NOT (g."IsDeleted")
+2025-12-12 14:39:06.444 +03:00 [INF] Найдено 6 жанров
+2025-12-12 14:39:06.445 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Services.Dtos.GenresDto.ShowGenreDto, Services, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-12 14:39:06.445 +03:00 [INF] Executed action LibrarySol.Conrollers.GenresController.GetAllGenres (LibrarySol) in 139.1043ms
+2025-12-12 14:39:06.445 +03:00 [INF] Executed endpoint 'LibrarySol.Conrollers.GenresController.GetAllGenres (LibrarySol)'
+2025-12-12 14:39:06.446 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/api/Genres/all-genres - 200 null application/json; charset=utf-8 169.878ms
+2025-12-12 14:40:16.563 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/api/Authors/list - null null
+2025-12-12 14:40:16.586 +03:00 [INF] Executing endpoint 'LibrarySol.Conrollers.AuthorsController.GetListOfAuthors (LibrarySol)'
+2025-12-12 14:40:16.635 +03:00 [INF] Route matched with {action = "GetListOfAuthors", controller = "Authors"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetListOfAuthors(System.Threading.CancellationToken) on controller LibrarySol.Conrollers.AuthorsController (LibrarySol).
+2025-12-12 14:40:16.653 +03:00 [INF] Запрос списка всех авторов
+2025-12-12 14:40:16.654 +03:00 [INF] Получение всех авторов
+2025-12-12 14:40:16.671 +03:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."FullName"
+FROM "Authors" AS a
+WHERE NOT (a."IsDeleted")
+2025-12-12 14:40:16.673 +03:00 [INF] Авторы получены (5)
+2025-12-12 14:40:16.673 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Services.Dtos.AuthorsDtos.ShowAuthorInBookDto, Services, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-12 14:40:16.675 +03:00 [INF] Executed action LibrarySol.Conrollers.AuthorsController.GetListOfAuthors (LibrarySol) in 39.6902ms
+2025-12-12 14:40:16.675 +03:00 [INF] Executed endpoint 'LibrarySol.Conrollers.AuthorsController.GetListOfAuthors (LibrarySol)'
+2025-12-12 14:40:16.676 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/api/Authors/list - 200 null application/json; charset=utf-8 114.334ms
+2025-12-12 14:41:19.383 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/index.html - null null
+2025-12-12 14:41:19.461 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/index.html - 200 null text/html;charset=utf-8 79.7924ms
+2025-12-12 14:41:19.497 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_vs/browserLink - null null
+2025-12-12 14:41:19.508 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-12 14:41:19.510 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 2.7894ms
+2025-12-12 14:41:19.534 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/_vs/browserLink - 200 null text/javascript; charset=UTF-8 37.6181ms
+2025-12-12 14:41:19.658 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - null null
+2025-12-12 14:41:19.673 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 15.987ms
+2025-12-12 14:41:38.524 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/api/Authors/byId?id=9 - null null
+2025-12-12 14:41:38.537 +03:00 [INF] Executing endpoint 'LibrarySol.Conrollers.AuthorsController.GetAuthorById (LibrarySol)'
+2025-12-12 14:41:38.543 +03:00 [INF] Route matched with {action = "GetAuthorById", controller = "Authors"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAuthorById(Int32, System.Threading.CancellationToken) on controller LibrarySol.Conrollers.AuthorsController (LibrarySol).
+2025-12-12 14:41:38.594 +03:00 [INF] Запрос автора по id = 9
+2025-12-12 14:41:38.595 +03:00 [INF] Получение автора: 9
+2025-12-12 14:41:38.923 +03:00 [INF] Executed DbCommand (19ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."BirthYear", t."FullName", t."IsDeleted", t0."Id", t0."AuthorId", t0."IsDeleted", t0."PublishYear", t0."Title"
+FROM (
+    SELECT a."Id", a."BirthYear", a."FullName", a."IsDeleted"
+    FROM "Authors" AS a
+    WHERE NOT (a."IsDeleted") AND a."Id" = @__id_0
+    LIMIT 1
+) AS t
+LEFT JOIN (
+    SELECT b."Id", b."AuthorId", b."IsDeleted", b."PublishYear", b."Title"
+    FROM "Books" AS b
+    WHERE NOT (b."IsDeleted")
+) AS t0 ON t."Id" = t0."AuthorId"
+ORDER BY t."Id"
+2025-12-12 14:41:39.129 +03:00 [INF] Executing OkObjectResult, writing value of type 'Services.Dtos.AuthorsDtos.GetAuthorDto'.
+2025-12-12 14:41:39.133 +03:00 [INF] Executed action LibrarySol.Conrollers.AuthorsController.GetAuthorById (LibrarySol) in 590.1795ms
+2025-12-12 14:41:39.133 +03:00 [INF] Executed endpoint 'LibrarySol.Conrollers.AuthorsController.GetAuthorById (LibrarySol)'
+2025-12-12 14:41:39.134 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/api/Authors/byId?id=9 - 200 null application/json; charset=utf-8 609.6656ms
+2025-12-12 14:42:13.015 +03:00 [INF] Request starting HTTP/2 PUT https://localhost:7080/api/Authors - application/json 80
+2025-12-12 14:42:13.016 +03:00 [INF] Executing endpoint 'LibrarySol.Conrollers.AuthorsController.UpdateAuthor (LibrarySol)'
+2025-12-12 14:42:13.021 +03:00 [INF] Route matched with {action = "UpdateAuthor", controller = "Authors"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateAuthor(Services.Dtos.AuthorsDtos.UpdateAuthorDto, System.Threading.CancellationToken) on controller LibrarySol.Conrollers.AuthorsController (LibrarySol).
+2025-12-12 14:42:13.111 +03:00 [INF] Запрос на обновление автора с id = 10
+2025-12-12 14:42:13.115 +03:00 [INF] Обновление автора: {"Id":10,"FullName":"Фредрик Бакман","BirthYear":1981,"$type":"UpdateAuthorDto"}
+2025-12-12 14:42:13.127 +03:00 [INF] Executed DbCommand (3ms) [Parameters=[@__dto_Id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."BirthYear", a."FullName", a."IsDeleted"
+FROM "Authors" AS a
+WHERE NOT (a."IsDeleted") AND a."Id" = @__dto_Id_0
+LIMIT 1
+2025-12-12 14:42:13.328 +03:00 [INF] Executed DbCommand (16ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (DbType = Int32), @p1='?'], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Authors" SET "BirthYear" = @p0, "FullName" = @p1
+WHERE "Id" = @p2;
+2025-12-12 14:42:13.340 +03:00 [INF] Автор с id = 10 успешно обновлён
+2025-12-12 14:42:13.340 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2025-12-12 14:42:13.341 +03:00 [INF] Executed action LibrarySol.Conrollers.AuthorsController.UpdateAuthor (LibrarySol) in 319.1132ms
+2025-12-12 14:42:13.341 +03:00 [INF] Executed endpoint 'LibrarySol.Conrollers.AuthorsController.UpdateAuthor (LibrarySol)'
+2025-12-12 14:42:13.341 +03:00 [INF] Request finished HTTP/2 PUT https://localhost:7080/api/Authors - 200 null text/plain; charset=utf-8 326.1741ms
+2025-12-12 14:42:42.861 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/api/Authors/list - null null
+2025-12-12 14:42:42.869 +03:00 [INF] Executing endpoint 'LibrarySol.Conrollers.AuthorsController.GetListOfAuthors (LibrarySol)'
+2025-12-12 14:42:42.869 +03:00 [INF] Route matched with {action = "GetListOfAuthors", controller = "Authors"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetListOfAuthors(System.Threading.CancellationToken) on controller LibrarySol.Conrollers.AuthorsController (LibrarySol).
+2025-12-12 14:42:42.874 +03:00 [INF] Запрос списка всех авторов
+2025-12-12 14:42:42.875 +03:00 [INF] Получение всех авторов
+2025-12-12 14:42:42.919 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."FullName"
+FROM "Authors" AS a
+WHERE NOT (a."IsDeleted")
+2025-12-12 14:42:42.920 +03:00 [INF] Авторы получены (5)
+2025-12-12 14:42:42.920 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Services.Dtos.AuthorsDtos.ShowAuthorInBookDto, Services, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-12 14:42:42.921 +03:00 [INF] Executed action LibrarySol.Conrollers.AuthorsController.GetListOfAuthors (LibrarySol) in 51.5107ms
+2025-12-12 14:42:42.921 +03:00 [INF] Executed endpoint 'LibrarySol.Conrollers.AuthorsController.GetListOfAuthors (LibrarySol)'
+2025-12-12 14:42:42.921 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/api/Authors/list - 200 null application/json; charset=utf-8 62.3643ms
+2025-12-12 14:47:26.986 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/api/Books/all - null null
+2025-12-12 14:47:26.999 +03:00 [INF] Executing endpoint 'LibrarySol.Conrollers.BooksController.GetAllBooks (LibrarySol)'
+2025-12-12 14:47:27.004 +03:00 [INF] Route matched with {action = "GetAllBooks", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBooks(System.Threading.CancellationToken) on controller LibrarySol.Conrollers.BooksController (LibrarySol).
+2025-12-12 14:47:27.008 +03:00 [INF] Запрос всех книг
+2025-12-12 14:47:27.010 +03:00 [INF] Получение всех книг
+2025-12-12 14:47:27.119 +03:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."Title", t."Id", t."FullName"
+FROM "Books" AS b
+INNER JOIN (
+    SELECT a."Id", a."FullName"
+    FROM "Authors" AS a
+    WHERE NOT (a."IsDeleted")
+) AS t ON b."AuthorId" = t."Id"
+WHERE NOT (b."IsDeleted")
+2025-12-12 14:47:27.121 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Services.Dtos.BooksDto.ShowBooksDto, Services, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-12 14:47:27.124 +03:00 [INF] Executed action LibrarySol.Conrollers.BooksController.GetAllBooks (LibrarySol) in 119.3812ms
+2025-12-12 14:47:27.124 +03:00 [INF] Executed endpoint 'LibrarySol.Conrollers.BooksController.GetAllBooks (LibrarySol)'
+2025-12-12 14:47:27.124 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/api/Books/all - 200 null application/json; charset=utf-8 139.2774ms
+2025-12-12 14:49:03.573 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/api/Books/by-id?id=4 - null null
+2025-12-12 14:49:03.598 +03:00 [INF] Executing endpoint 'LibrarySol.Conrollers.BooksController.GetBookById (LibrarySol)'
+2025-12-12 14:49:03.603 +03:00 [INF] Route matched with {action = "GetBookById", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetBookById(Int32, System.Threading.CancellationToken) on controller LibrarySol.Conrollers.BooksController (LibrarySol).
+2025-12-12 14:49:03.608 +03:00 [INF] Запрос книги по id = 4
+2025-12-12 14:49:03.610 +03:00 [INF] Получение книги по id = 4
+2025-12-12 14:49:03.699 +03:00 [INF] Executed DbCommand (37ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t0."Id", t0."AuthorId", t0."IsDeleted", t0."PublishYear", t0."Title", t0."Id0", t1."BooksId", t1."GenresId", t1."Id", t1."IsDeleted", t1."Name", t0."BirthYear", t0."FullName", t0."IsDeleted0"
+FROM (
+    SELECT b."Id", b."AuthorId", b."IsDeleted", b."PublishYear", b."Title", t."Id" AS "Id0", t."BirthYear", t."FullName", t."IsDeleted" AS "IsDeleted0"
+    FROM "Books" AS b
+    INNER JOIN (
+        SELECT a."Id", a."BirthYear", a."FullName", a."IsDeleted"
+        FROM "Authors" AS a
+        WHERE NOT (a."IsDeleted")
+    ) AS t ON b."AuthorId" = t."Id"
+    WHERE NOT (b."IsDeleted") AND b."Id" = @__id_0
+    LIMIT 1
+) AS t0
+LEFT JOIN (
+    SELECT b0."BooksId", b0."GenresId", t2."Id", t2."IsDeleted", t2."Name"
+    FROM "BookGenre" AS b0
+    INNER JOIN (
+        SELECT g."Id", g."IsDeleted", g."Name"
+        FROM "Genres" AS g
+        WHERE NOT (g."IsDeleted")
+    ) AS t2 ON b0."GenresId" = t2."Id"
+) AS t1 ON t0."Id" = t1."BooksId"
+ORDER BY t0."Id", t0."Id0", t1."BooksId", t1."GenresId"
+2025-12-12 14:49:03.733 +03:00 [INF] Executing OkObjectResult, writing value of type 'Services.Dtos.BooksDto.ShowBookDto'.
+2025-12-12 14:49:03.736 +03:00 [INF] Executed action LibrarySol.Conrollers.BooksController.GetBookById (LibrarySol) in 132.6702ms
+2025-12-12 14:49:03.736 +03:00 [INF] Executed endpoint 'LibrarySol.Conrollers.BooksController.GetBookById (LibrarySol)'
+2025-12-12 14:49:03.736 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/api/Books/by-id?id=4 - 200 null application/json; charset=utf-8 164.8639ms
+2025-12-12 14:50:04.150 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7080/api/Books/by-id?id=2 - null null
+2025-12-12 14:50:04.176 +03:00 [INF] Executing endpoint 'LibrarySol.Conrollers.BooksController.GetBookById (LibrarySol)'
+2025-12-12 14:50:04.176 +03:00 [INF] Route matched with {action = "GetBookById", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetBookById(Int32, System.Threading.CancellationToken) on controller LibrarySol.Conrollers.BooksController (LibrarySol).
+2025-12-12 14:50:04.190 +03:00 [INF] Запрос книги по id = 2
+2025-12-12 14:50:04.190 +03:00 [INF] Получение книги по id = 2
+2025-12-12 14:50:04.195 +03:00 [INF] Executed DbCommand (3ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT t0."Id", t0."AuthorId", t0."IsDeleted", t0."PublishYear", t0."Title", t0."Id0", t1."BooksId", t1."GenresId", t1."Id", t1."IsDeleted", t1."Name", t0."BirthYear", t0."FullName", t0."IsDeleted0"
+FROM (
+    SELECT b."Id", b."AuthorId", b."IsDeleted", b."PublishYear", b."Title", t."Id" AS "Id0", t."BirthYear", t."FullName", t."IsDeleted" AS "IsDeleted0"
+    FROM "Books" AS b
+    INNER JOIN (
+        SELECT a."Id", a."BirthYear", a."FullName", a."IsDeleted"
+        FROM "Authors" AS a
+        WHERE NOT (a."IsDeleted")
+    ) AS t ON b."AuthorId" = t."Id"
+    WHERE NOT (b."IsDeleted") AND b."Id" = @__id_0
+    LIMIT 1
+) AS t0
+LEFT JOIN (
+    SELECT b0."BooksId", b0."GenresId", t2."Id", t2."IsDeleted", t2."Name"
+    FROM "BookGenre" AS b0
+    INNER JOIN (
+        SELECT g."Id", g."IsDeleted", g."Name"
+        FROM "Genres" AS g
+        WHERE NOT (g."IsDeleted")
+    ) AS t2 ON b0."GenresId" = t2."Id"
+) AS t1 ON t0."Id" = t1."BooksId"
+ORDER BY t0."Id", t0."Id0", t1."BooksId", t1."GenresId"
+2025-12-12 14:50:04.199 +03:00 [INF] Executing OkObjectResult, writing value of type 'Services.Dtos.BooksDto.ShowBookDto'.
+2025-12-12 14:50:04.200 +03:00 [INF] Executed action LibrarySol.Conrollers.BooksController.GetBookById (LibrarySol) in 23.2612ms
+2025-12-12 14:50:04.200 +03:00 [INF] Executed endpoint 'LibrarySol.Conrollers.BooksController.GetBookById (LibrarySol)'
+2025-12-12 14:50:04.200 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7080/api/Books/by-id?id=2 - 200 null application/json; charset=utf-8 50.1944ms
+2025-12-12 14:50:15.875 +03:00 [INF] Request starting HTTP/2 PUT https://localhost:7080/api/Books - application/json 120
+2025-12-12 14:50:15.875 +03:00 [INF] Executing endpoint 'LibrarySol.Conrollers.BooksController.UpdateBook (LibrarySol)'
+2025-12-12 14:50:15.883 +03:00 [INF] Route matched with {action = "UpdateBook", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] UpdateBook(Services.Dtos.BooksDto.UpdateBookDto, System.Threading.CancellationToken) on controller LibrarySol.Conrollers.BooksController (LibrarySol).
+2025-12-12 14:50:15.945 +03:00 [INF] Запрос на обновление книги {"Id":4,"GenresId":[0],"Title":"Книга мертвых","PublishYear":2000,"AuthorId":7,"$type":"UpdateBookDto"}
+2025-12-12 14:50:15.970 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@__dto_PublishYear_0='?' (DbType = Int32), @__dto_AuthorId_1='?' (DbType = Int32), @__dto_Title_2='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Books" AS b
+    WHERE NOT (b."IsDeleted") AND b."PublishYear" = @__dto_PublishYear_0 AND b."AuthorId" = @__dto_AuthorId_1 AND b."Title" = @__dto_Title_2)
+2025-12-12 14:50:15.978 +03:00 [WRN] Попытка обновления книги на дубликат {"Id":4,"GenresId":[0],"Title":"Книга мертвых","PublishYear":2000,"AuthorId":7,"$type":"UpdateBookDto"}
+2025-12-12 14:50:15.979 +03:00 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2025-12-12 14:50:15.980 +03:00 [INF] Executed action LibrarySol.Conrollers.BooksController.UpdateBook (LibrarySol) in 96.9327ms
+2025-12-12 14:50:15.980 +03:00 [INF] Executed endpoint 'LibrarySol.Conrollers.BooksController.UpdateBook (LibrarySol)'
+2025-12-12 14:50:15.980 +03:00 [INF] Request finished HTTP/2 PUT https://localhost:7080/api/Books - 400 null text/plain; charset=utf-8 105.6145ms

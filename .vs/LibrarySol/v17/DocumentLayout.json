@@ -1,0 +1,923 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\data\\appdbconextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|solutionrelative:data\\appdbconextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\data\\repository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|solutionrelative:data\\repository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\data\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|solutionrelative:data\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\data\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|solutionrelative:data\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4DB8E91-EA10-47C9-B15C-4F1CA8F562C2}|LibrarySol\\LibrarySol.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\librarysol\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4DB8E91-EA10-47C9-B15C-4F1CA8F562C2}|LibrarySol\\LibrarySol.csproj|solutionrelative:librarysol\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\dtos\\paginationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\dtos\\paginationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\services\\interfaces\\ibooksservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\services\\interfaces\\ibooksservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\services\\interfaces\\igenresservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\services\\interfaces\\igenresservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\services\\interfaces\\iloansservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\services\\interfaces\\iloansservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\services\\authorsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\services\\authorsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\services\\booksservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\services\\booksservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\services\\genresservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\services\\genresservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\services\\loansservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\services\\loansservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4DB8E91-EA10-47C9-B15C-4F1CA8F562C2}|LibrarySol\\LibrarySol.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\librarysol\\conrollers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4DB8E91-EA10-47C9-B15C-4F1CA8F562C2}|LibrarySol\\LibrarySol.csproj|solutionrelative:librarysol\\conrollers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\data\\migrations\\20251215171858_softdeletecorrect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|solutionrelative:data\\migrations\\20251215171858_softdeletecorrect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4DB8E91-EA10-47C9-B15C-4F1CA8F562C2}|LibrarySol\\LibrarySol.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\librarysol\\conrollers\\genrescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4DB8E91-EA10-47C9-B15C-4F1CA8F562C2}|LibrarySol\\LibrarySol.csproj|solutionrelative:librarysol\\conrollers\\genrescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4DB8E91-EA10-47C9-B15C-4F1CA8F562C2}|LibrarySol\\LibrarySol.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\librarysol\\conrollers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4DB8E91-EA10-47C9-B15C-4F1CA8F562C2}|LibrarySol\\LibrarySol.csproj|solutionrelative:librarysol\\conrollers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4DB8E91-EA10-47C9-B15C-4F1CA8F562C2}|LibrarySol\\LibrarySol.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\librarysol\\conrollers\\loanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4DB8E91-EA10-47C9-B15C-4F1CA8F562C2}|LibrarySol\\LibrarySol.csproj|solutionrelative:librarysol\\conrollers\\loanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\dtos\\booksdto\\topbooksdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\dtos\\booksdto\\topbooksdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\dtos\\booksdto\\updatebookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\dtos\\booksdto\\updatebookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\dtos\\genresdto\\showgenredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\dtos\\genresdto\\showgenredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\dtos\\loansdto\\readerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\dtos\\loansdto\\readerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\dtos\\loansdto\\showactiveloandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\dtos\\loansdto\\showactiveloandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\services\\interfaces\\iauthorsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\services\\interfaces\\iauthorsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\data\\migrations\\20251128085257_fixstringlengths.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|solutionrelative:data\\migrations\\20251128085257_fixstringlengths.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\data\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|solutionrelative:data\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\dtos\\loansdto\\loansofthebookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\dtos\\loansdto\\loansofthebookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\dtos\\loansdto\\addloandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\dtos\\loansdto\\addloandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\data\\extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|solutionrelative:data\\extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4DB8E91-EA10-47C9-B15C-4F1CA8F562C2}|LibrarySol\\LibrarySol.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\librarysol\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D4DB8E91-EA10-47C9-B15C-4F1CA8F562C2}|LibrarySol\\LibrarySol.csproj|solutionrelative:librarysol\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE8C40B8-1199-46F1-BEFE-A93EBFDDACF8}|Tests\\Tests.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\tests\\shoptop3bookstest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE8C40B8-1199-46F1-BEFE-A93EBFDDACF8}|Tests\\Tests.csproj|solutionrelative:tests\\shoptop3bookstest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE8C40B8-1199-46F1-BEFE-A93EBFDDACF8}|Tests\\Tests.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\tests\\booksaddcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE8C40B8-1199-46F1-BEFE-A93EBFDDACF8}|Tests\\Tests.csproj|solutionrelative:tests\\booksaddcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\dtos\\booksdto\\topbookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\dtos\\booksdto\\topbookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\dtos\\authorsdtos\\getauthordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\dtos\\authorsdtos\\getauthordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\dtos\\authorsdtos\\getauthorsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\dtos\\authorsdtos\\getauthorsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\dtos\\authorsdtos\\showauthorinbookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\dtos\\authorsdtos\\showauthorinbookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\dtos\\authorsdtos\\updateauthordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\dtos\\authorsdtos\\updateauthordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\dtos\\booksdto\\filtersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\dtos\\booksdto\\filtersdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\dtos\\booksdto\\showbooksdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\dtos\\booksdto\\showbooksdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\dtos\\booksdto\\showbookinmasterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\dtos\\booksdto\\showbookinmasterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\dtos\\booksdto\\addgenretothebookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\dtos\\booksdto\\addgenretothebookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\dtos\\booksdto\\showbookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\dtos\\booksdto\\showbookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\dtos\\genresdto\\addgenredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\dtos\\genresdto\\addgenredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\dtos\\authorsdtos\\addauthordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\dtos\\authorsdtos\\addauthordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\services\\dtos\\booksdto\\addbookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09693A35-15E2-4C53-972C-817462B2CA73}|Services\\Services.csproj|solutionrelative:services\\dtos\\booksdto\\addbookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\data\\repository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|solutionrelative:data\\repository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\data\\models\\queryparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|solutionrelative:data\\models\\queryparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\data\\models\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|solutionrelative:data\\models\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\data\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|solutionrelative:data\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\data\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|solutionrelative:data\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\data\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA5F7C0-C366-4166-AE57-619DB4D10070}|Data\\Data.csproj|solutionrelative:data\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4DB8E91-EA10-47C9-B15C-4F1CA8F562C2}|LibrarySol\\LibrarySol.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\librarysol\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D4DB8E91-EA10-47C9-B15C-4F1CA8F562C2}|LibrarySol\\LibrarySol.csproj|solutionrelative:librarysol\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4DB8E91-EA10-47C9-B15C-4F1CA8F562C2}|LibrarySol\\LibrarySol.csproj|c:\\users\\dasha\\desktop\\syka\\piazda\\librarysol\\librarysol\\librarysol.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D4DB8E91-EA10-47C9-B15C-4F1CA8F562C2}|LibrarySol\\LibrarySol.csproj|solutionrelative:librarysol\\librarysol.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IGenresService.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Services\\Interfaces\\IGenresService.cs",
+              "RelativeDocumentMoniker": "Services\\Services\\Interfaces\\IGenresService.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Services\\Interfaces\\IGenresService.cs",
+              "RelativeToolTip": "Services\\Services\\Interfaces\\IGenresService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:42:18.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IBooksService.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Services\\Interfaces\\IBooksService.cs",
+              "RelativeDocumentMoniker": "Services\\Services\\Interfaces\\IBooksService.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Services\\Interfaces\\IBooksService.cs",
+              "RelativeToolTip": "Services\\Services\\Interfaces\\IBooksService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:42:06.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PaginationRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\PaginationRequest.cs",
+              "RelativeDocumentMoniker": "Services\\Dtos\\PaginationRequest.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\PaginationRequest.cs",
+              "RelativeToolTip": "Services\\Dtos\\PaginationRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T14:04:11.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\LibrarySol\\Program.cs",
+              "RelativeDocumentMoniker": "LibrarySol\\Program.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\LibrarySol\\Program.cs",
+              "RelativeToolTip": "LibrarySol\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:35:33.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "Data\\Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T11:31:45.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Models\\Author.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\Author.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Models\\Author.cs",
+              "RelativeToolTip": "Data\\Models\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:34:45.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "Services\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\MappingProfile.cs",
+              "RelativeToolTip": "Services\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:54:57.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Repository\\Repository.cs",
+              "RelativeDocumentMoniker": "Data\\Repository\\Repository.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Repository\\Repository.cs",
+              "RelativeToolTip": "Data\\Repository\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:34:54.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA+wAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T11:46:52.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbConextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\AppDbConextFactory.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbConextFactory.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\AppDbConextFactory.cs",
+              "RelativeToolTip": "Data\\AppDbConextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:03:23.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoansService.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Services\\LoansService.cs",
+              "RelativeDocumentMoniker": "Services\\Services\\LoansService.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Services\\LoansService.cs",
+              "RelativeToolTip": "Services\\Services\\LoansService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:42:38.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GenresService.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Services\\GenresService.cs",
+              "RelativeDocumentMoniker": "Services\\Services\\GenresService.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Services\\GenresService.cs",
+              "RelativeToolTip": "Services\\Services\\GenresService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:41:47.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BooksService.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Services\\BooksService.cs",
+              "RelativeDocumentMoniker": "Services\\Services\\BooksService.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Services\\BooksService.cs",
+              "RelativeToolTip": "Services\\Services\\BooksService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:34:05.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthorsService.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Services\\AuthorsService.cs",
+              "RelativeDocumentMoniker": "Services\\Services\\AuthorsService.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Services\\AuthorsService.cs",
+              "RelativeToolTip": "Services\\Services\\AuthorsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:15:45.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ILoansService.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Services\\Interfaces\\ILoansService.cs",
+              "RelativeDocumentMoniker": "Services\\Services\\Interfaces\\ILoansService.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Services\\Interfaces\\ILoansService.cs",
+              "RelativeToolTip": "Services\\Services\\Interfaces\\ILoansService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:42:27.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Extensions.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Extensions.cs",
+              "RelativeDocumentMoniker": "Services\\Extensions.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Extensions.cs",
+              "RelativeToolTip": "Services\\Extensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:15:25.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\LibrarySol\\Conrollers\\BooksController.cs",
+              "RelativeDocumentMoniker": "LibrarySol\\Conrollers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\LibrarySol\\Conrollers\\BooksController.cs",
+              "RelativeToolTip": "LibrarySol\\Conrollers\\BooksController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwB8AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:35:10.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20251215171858_SoftDeleteCorrect.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Migrations\\20251215171858_SoftDeleteCorrect.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20251215171858_SoftDeleteCorrect.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Migrations\\20251215171858_SoftDeleteCorrect.cs",
+              "RelativeToolTip": "Data\\Migrations\\20251215171858_SoftDeleteCorrect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T17:20:19.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoansController.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\LibrarySol\\Conrollers\\LoansController.cs",
+              "RelativeDocumentMoniker": "LibrarySol\\Conrollers\\LoansController.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\LibrarySol\\Conrollers\\LoansController.cs",
+              "RelativeToolTip": "LibrarySol\\Conrollers\\LoansController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:35:26.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GenresController.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\LibrarySol\\Conrollers\\GenresController.cs",
+              "RelativeDocumentMoniker": "LibrarySol\\Conrollers\\GenresController.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\LibrarySol\\Conrollers\\GenresController.cs",
+              "RelativeToolTip": "LibrarySol\\Conrollers\\GenresController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAkwAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:35:23.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthorsController.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\LibrarySol\\Conrollers\\AuthorsController.cs",
+              "RelativeDocumentMoniker": "LibrarySol\\Conrollers\\AuthorsController.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\LibrarySol\\Conrollers\\AuthorsController.cs",
+              "RelativeToolTip": "LibrarySol\\Conrollers\\AuthorsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:35:04.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TopBooksDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\BooksDto\\TopBooksDto.cs",
+              "RelativeDocumentMoniker": "Services\\Dtos\\BooksDto\\TopBooksDto.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\BooksDto\\TopBooksDto.cs",
+              "RelativeToolTip": "Services\\Dtos\\BooksDto\\TopBooksDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:38:34.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UpdateBookDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\BooksDto\\UpdateBookDto.cs",
+              "RelativeDocumentMoniker": "Services\\Dtos\\BooksDto\\UpdateBookDto.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\BooksDto\\UpdateBookDto.cs",
+              "RelativeToolTip": "Services\\Dtos\\BooksDto\\UpdateBookDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:38:41.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ShowGenreDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\GenresDto\\ShowGenreDto.cs",
+              "RelativeDocumentMoniker": "Services\\Dtos\\GenresDto\\ShowGenreDto.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\GenresDto\\ShowGenreDto.cs",
+              "RelativeToolTip": "Services\\Dtos\\GenresDto\\ShowGenreDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:38:54.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ReaderDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\LoansDto\\ReaderDto.cs",
+              "RelativeDocumentMoniker": "Services\\Dtos\\LoansDto\\ReaderDto.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\LoansDto\\ReaderDto.cs",
+              "RelativeToolTip": "Services\\Dtos\\LoansDto\\ReaderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:39:23.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ShowActiveLoanDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\LoansDto\\ShowActiveLoanDto.cs",
+              "RelativeDocumentMoniker": "Services\\Dtos\\LoansDto\\ShowActiveLoanDto.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\LoansDto\\ShowActiveLoanDto.cs",
+              "RelativeToolTip": "Services\\Dtos\\LoansDto\\ShowActiveLoanDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:39:30.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IAuthorsService.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Services\\Interfaces\\IAuthorsService.cs",
+              "RelativeDocumentMoniker": "Services\\Services\\Interfaces\\IAuthorsService.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Services\\Interfaces\\IAuthorsService.cs",
+              "RelativeToolTip": "Services\\Services\\Interfaces\\IAuthorsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:41:56.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20251128085257_FixStringLengths.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Migrations\\20251128085257_FixStringLengths.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20251128085257_FixStringLengths.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Migrations\\20251128085257_FixStringLengths.cs",
+              "RelativeToolTip": "Data\\Migrations\\20251128085257_FixStringLengths.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:58:40.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Data\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T10:45:15.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AddLoanDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\LoansDto\\AddLoanDto.cs",
+              "RelativeDocumentMoniker": "Services\\Dtos\\LoansDto\\AddLoanDto.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\LoansDto\\AddLoanDto.cs",
+              "RelativeToolTip": "Services\\Dtos\\LoansDto\\AddLoanDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:39:08.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "LoansOfTheBookDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\LoansDto\\LoansOfTheBookDto.cs",
+              "RelativeDocumentMoniker": "Services\\Dtos\\LoansDto\\LoansOfTheBookDto.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\LoansDto\\LoansOfTheBookDto.cs",
+              "RelativeToolTip": "Services\\Dtos\\LoansDto\\LoansOfTheBookDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:39:14.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Extensions.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Extensions.cs",
+              "RelativeDocumentMoniker": "Data\\Extensions.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Extensions.cs",
+              "RelativeToolTip": "Data\\Extensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T14:59:39.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\LibrarySol\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "LibrarySol\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\LibrarySol\\appsettings.Development.json",
+              "RelativeToolTip": "LibrarySol\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T09:04:19.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BooksAddControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Tests\\BooksAddControllerTests.cs",
+              "RelativeDocumentMoniker": "Tests\\BooksAddControllerTests.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Tests\\BooksAddControllerTests.cs",
+              "RelativeToolTip": "Tests\\BooksAddControllerTests.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T09:29:34.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "GetAuthorDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\AuthorsDtos\\GetAuthorDto.cs",
+              "RelativeDocumentMoniker": "Services\\Dtos\\AuthorsDtos\\GetAuthorDto.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\AuthorsDtos\\GetAuthorDto.cs",
+              "RelativeToolTip": "Services\\Dtos\\AuthorsDtos\\GetAuthorDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:36:32.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "TopBookDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\BooksDto\\TopBookDto.cs",
+              "RelativeDocumentMoniker": "Services\\Dtos\\BooksDto\\TopBookDto.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\BooksDto\\TopBookDto.cs",
+              "RelativeToolTip": "Services\\Dtos\\BooksDto\\TopBookDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:38:23.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ShopTop3BooksTest.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Tests\\ShopTop3BooksTest.cs",
+              "RelativeDocumentMoniker": "Tests\\ShopTop3BooksTest.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Tests\\ShopTop3BooksTest.cs",
+              "RelativeToolTip": "Tests\\ShopTop3BooksTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T09:48:55.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "GetAuthorsDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\AuthorsDtos\\GetAuthorsDto.cs",
+              "RelativeDocumentMoniker": "Services\\Dtos\\AuthorsDtos\\GetAuthorsDto.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\AuthorsDtos\\GetAuthorsDto.cs",
+              "RelativeToolTip": "Services\\Dtos\\AuthorsDtos\\GetAuthorsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:36:51.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ShowAuthorInBookDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\AuthorsDtos\\ShowAuthorInBookDto.cs",
+              "RelativeDocumentMoniker": "Services\\Dtos\\AuthorsDtos\\ShowAuthorInBookDto.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\AuthorsDtos\\ShowAuthorInBookDto.cs",
+              "RelativeToolTip": "Services\\Dtos\\AuthorsDtos\\ShowAuthorInBookDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:37:07.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UpdateAuthorDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\AuthorsDtos\\UpdateAuthorDto.cs",
+              "RelativeDocumentMoniker": "Services\\Dtos\\AuthorsDtos\\UpdateAuthorDto.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\AuthorsDtos\\UpdateAuthorDto.cs",
+              "RelativeToolTip": "Services\\Dtos\\AuthorsDtos\\UpdateAuthorDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:37:18.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "FiltersDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\BooksDto\\FiltersDto.cs",
+              "RelativeDocumentMoniker": "Services\\Dtos\\BooksDto\\FiltersDto.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\BooksDto\\FiltersDto.cs",
+              "RelativeToolTip": "Services\\Dtos\\BooksDto\\FiltersDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T08:48:12.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ShowBooksDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\BooksDto\\ShowBooksDto.cs",
+              "RelativeDocumentMoniker": "Services\\Dtos\\BooksDto\\ShowBooksDto.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\BooksDto\\ShowBooksDto.cs",
+              "RelativeToolTip": "Services\\Dtos\\BooksDto\\ShowBooksDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:38:15.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ShowBookInMasterDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\BooksDto\\ShowBookInMasterDto.cs",
+              "RelativeDocumentMoniker": "Services\\Dtos\\BooksDto\\ShowBookInMasterDto.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\BooksDto\\ShowBookInMasterDto.cs",
+              "RelativeToolTip": "Services\\Dtos\\BooksDto\\ShowBookInMasterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:38:08.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AddGenreToTheBookDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\BooksDto\\AddGenreToTheBookDto.cs",
+              "RelativeDocumentMoniker": "Services\\Dtos\\BooksDto\\AddGenreToTheBookDto.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\BooksDto\\AddGenreToTheBookDto.cs",
+              "RelativeToolTip": "Services\\Dtos\\BooksDto\\AddGenreToTheBookDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:37:47.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ShowBookDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\BooksDto\\ShowBookDto.cs",
+              "RelativeDocumentMoniker": "Services\\Dtos\\BooksDto\\ShowBookDto.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\BooksDto\\ShowBookDto.cs",
+              "RelativeToolTip": "Services\\Dtos\\BooksDto\\ShowBookDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:37:58.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AddGenreDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\GenresDto\\AddGenreDto.cs",
+              "RelativeDocumentMoniker": "Services\\Dtos\\GenresDto\\AddGenreDto.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\GenresDto\\AddGenreDto.cs",
+              "RelativeToolTip": "Services\\Dtos\\GenresDto\\AddGenreDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:38:48.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AddAuthorDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\AuthorsDtos\\AddAuthorDto.cs",
+              "RelativeDocumentMoniker": "Services\\Dtos\\AuthorsDtos\\AddAuthorDto.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\AuthorsDtos\\AddAuthorDto.cs",
+              "RelativeToolTip": "Services\\Dtos\\AuthorsDtos\\AddAuthorDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:36:19.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "AddBookDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\BooksDto\\AddBookDto.cs",
+              "RelativeDocumentMoniker": "Services\\Dtos\\BooksDto\\AddBookDto.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Services\\Dtos\\BooksDto\\AddBookDto.cs",
+              "RelativeToolTip": "Services\\Dtos\\BooksDto\\AddBookDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:37:28.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Repository\\IRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Repository\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Repository\\IRepository.cs",
+              "RelativeToolTip": "Data\\Repository\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:34:52.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "QueryParams.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Models\\QueryParams.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\QueryParams.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Models\\QueryParams.cs",
+              "RelativeToolTip": "Data\\Models\\QueryParams.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAIBJwBMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T10:34:57.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "PagedResult.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Models\\PagedResult.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\PagedResult.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Models\\PagedResult.cs",
+              "RelativeToolTip": "Data\\Models\\PagedResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T11:38:47.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Loan.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Models\\Loan.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\Loan.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Models\\Loan.cs",
+              "RelativeToolTip": "Data\\Models\\Loan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:34:50.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Models\\Genre.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\Genre.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Models\\Genre.cs",
+              "RelativeToolTip": "Data\\Models\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:34:49.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\Data\\Models\\Book.cs",
+              "RelativeToolTip": "Data\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:34:48.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\LibrarySol\\appsettings.json",
+              "RelativeDocumentMoniker": "LibrarySol\\appsettings.json",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\LibrarySol\\appsettings.json",
+              "RelativeToolTip": "LibrarySol\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T09:04:16.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "LibrarySol.csproj",
+              "DocumentMoniker": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\LibrarySol\\LibrarySol.csproj",
+              "RelativeDocumentMoniker": "LibrarySol\\LibrarySol.csproj",
+              "ToolTip": "C:\\Users\\Dasha\\Desktop\\Syka\\Piazda\\LibrarySol\\LibrarySol\\LibrarySol.csproj",
+              "RelativeToolTip": "LibrarySol\\LibrarySol.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-09T09:19:02.806Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
